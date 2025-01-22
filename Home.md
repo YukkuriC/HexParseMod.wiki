@@ -1,7 +1,3 @@
-[<img src="https://static-beta.curseforge.com/images/favicon.ico" style="width:1em"/>
-CurseForge](https://www.curseforge.com/minecraft/mc-mods/hexparse)
-[<img src="https://modrinth.com/favicon.ico" style="width:1em"/>Modrinth](https://modrinth.com/mod/hexparse)
-
 Provides a pair of patterns and a set of commands to convert custom code into (pattern or literal) list iota; requires
 player to have a focus item in hand.
 
